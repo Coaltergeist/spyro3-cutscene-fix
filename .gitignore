@@ -1,0 +1,11 @@
+# OpenPete's compile cache and per-player data
+.build/
+data/
+
+# Release zips go on the Releases page
+*.zip
+
+# Never commit game data
+*.bin
+*.cue
+*.iso

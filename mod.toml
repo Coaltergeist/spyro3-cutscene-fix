@@ -1,0 +1,12 @@
+# spyro3-spike-cutscene - play "Spike is Born" before the Spike's Arena boss
+# fight on revision 1.0 of Spyro: Year of the Dragon, as revision 1.1 does.
+
+[mod]
+id      = "spyro3-spike-cutscene"
+name    = "Spyro 3 Spike is Born Cutscene"
+version = "1.0.0"
+game    = "spyro-3"
+api     = 13
+state    = "none"       # decides from guest state on every call
+runahead = "host-fx"    # logs when the cutscene starts
+sim_mutative = true     # plays a cutscene the 1.0 disc skips
